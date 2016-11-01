@@ -175,3 +175,5 @@ Example:
 ```lua
 /cast [mod:ctrl harm @player] Holy Light
 ```
+
+You will only cast Holy Light if you have CTRL pressed and the target is hostile. It will also target your character.
