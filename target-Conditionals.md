@@ -1,4 +1,4 @@
-# About few words about'/target' macros
+# A few words about'/target' macros
 
 In theory, you can use every Conditional from the [Cast Conditionals](github.com/DennisWG/CastModifier/wiki/cast-Conditionals) section. However, a few of them behave a little different in '/target' macros. Here's a list of them:
 
