@@ -1,4 +1,4 @@
-# This is a list of all available Conditionals for '/cast' macros
+# A list of all available Conditionals for '/cast' macros
 
 ### Branching
 
