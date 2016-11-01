@@ -167,6 +167,58 @@ Example:
 
 This macro will cast Arcane Brilliance when you are in a party. It will cast Arcane Intellect instead when you are in a raid.
 
+### [no]buff:name, [no]debuff:name, [no]mybuff:name, [no]mydebuff:name
+
+Ensures that you (mybuff/mydebuff) or the specified target (buff/debuff) has the given buff or debuff. May be inverted by adding a 'no' at the beginning. The name of the buff may be abbreviated and must not contain anything that isn't a letter from the English alphabet. Spaces, however, can be replaced by an underscore '_'.
+
+Examples:
+```lua
+/cast [nobuff:Fortitude @mouseover] Power Word: Fortitude
+```
+
+Will cast Power Word: Fortitude on your mouseover target if no such buff could be found on it.
+
+```lua
+/cast [mybuff:Blood_Fury] Healing Wave
+```
+
+Will cast Healing Wave on your target (or yourself if no target) only while Blood Fury is active.
+
+### power>amount, power<amount, mypower>amount, mypower<amount
+
+Checks whether or not you (mypower) or the specified target (power) has the given amount of its power type.
+
+Examples:
+```lua
+/cast [mypower>60] Heroic Strike
+```
+
+Will cast Heroic Strike when you have more than 60% rage.
+
+```lua
+/cast [harm @target power>10] Mana Burn
+```
+
+Will cast Mana Burn as long as your current target has more than 10% power.
+
+### hp>amount, hp<amount, myhp>amount, myhp<amount
+
+Checks whether or not you (myhp) or the specified target (hp) has the given amount of hit points.
+
+Examples:
+```lua
+/cast [myhp<40 @player] Flash Heal; Flash heal
+```
+
+Will cast Flash Heal either on yourself when you have less than 40% health, or on your current target if you have more than that.
+
+```lua
+/cast [hp<20] Execute; Bloodthirst
+```
+
+Will cast Bloodthirst until your target has less than 20% health. At that point the macro will only cast Execute.
+
+
 ### Combining Conditionals
 
 In the previous examples, I've made use of the feature of combining Conditionals. You're able to combine one Conditional of each category to create an 'and' equivalent conjunction, by adding additional Conditionals, separated by white spaces, into the brackets.
@@ -177,3 +229,5 @@ Example:
 ```
 
 You will only cast Holy Light if you have CTRL pressed and the target is hostile. It will also target your character.
+
+
