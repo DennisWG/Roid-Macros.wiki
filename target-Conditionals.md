@@ -20,7 +20,7 @@ An example:
 This will target Ragnaros, if your mouseover target is hostile to yourself. If it isn't the player Dotalock will be targeted instead.
 
 
-Additionally, assume you want to target your mouseover target depending on whether or not some pre-conditions are met. In Vanilla WoW, there is no way to something like that. With this AddOn, however, we can do something like this:
+Additionally, assume you want to target your mouseover target depending on whether or not some pre-conditions are met. In Vanilla WoW, there is no way to do something like that. With this AddOn, however, we can do something like this:
 
 ```lua
 /target [harm @target] @targettarget
