@@ -8,7 +8,7 @@ The unit that will be selected after evaluating every Conditional. E.g. `/target
 ##### checked target
 The unit against which all Conditionals will be checked. E.g. `/target [harm @mouseover] Ragnaros` - Your current mouseover target will be the `checked target` while `Ragnaros` is still the `final target`.
 
-
+----
 As stated before, instead of checking the final target, all conditionals will be validated against the checked target. This means that your checked target may or may not be the same as your final target. This allows you to create more specialized macros and, on top of that, is more intuitive to use.
 
 An example:
