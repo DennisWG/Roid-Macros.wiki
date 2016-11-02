@@ -28,9 +28,6 @@ Additionally, assume you want to target your mouseover target depending on wheth
 
 When you use this macro, you will target your target's target if your current target is considered hostile towards you.
 
-##### important
-If you do not provide a `checked target` it will default to your current target. If you currently do not have a target, all Conditionals will be validated against yourself.
-
 ## Known issues
 
 Assume you're assaulting a capital like Orgrimmar or Stormwind and you have a macro like the following:
