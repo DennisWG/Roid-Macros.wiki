@@ -1,3 +1,3 @@
-## A list of AddOns that are supported by CastModifier
+## A list of AddOns that enhance CastModifier's capabilities
 
 * ClassicFocus - Allows you to use @focus for your target specifiers! `/cast [@focus] Chain heal`
