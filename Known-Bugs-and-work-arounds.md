@@ -21,4 +21,4 @@ Example:
 /cast [@target help] Chain Heal; Frost Shock
 ```
 
-This will only activate the range and cooldown check and not check Frost Shock at all!
+This will only activate the range and cooldown check for Chain Heal and not check Frost Shock at all!
