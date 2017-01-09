@@ -201,6 +201,18 @@ Will cast Heroic Strike when you have more than 60% rage.
 
 Will cast Mana Burn as long as your current target has more than 10% power.
 
+### [my]rawpower
+
+Behaves the same way as [my]power, except that it checks raw power values instead of percentage based ones.
+
+Example:
+
+```lua
+/cast [myrawpower<390] Arcane Explosion(Rank 1); Arcane Explosion
+```
+
+Will cast max rank Arcane Explosion as long as you have the mana to do so and will cast Arcane Explosion Rank 1 when you don't.
+
 ### hp>amount, hp<amount, myhp>amount, myhp<amount
 
 Checks whether or not you (myhp) or the specified target (hp) has the given amount of hit points.
