@@ -12,8 +12,8 @@ Currently, the following UnitFrames have been tested and are compatible with thi
 * PerfectRaid
 * pfUI
 * sRaidFrames
-* XPerl
 * UnitFramesImproved_Vanilla
+* XPerl
 
 Please Note:
 If your AddOn is not on that list, please give it a try anyway! I've implemented this in a way where it very well might work in your UnitFrames AddOn as well! If it does not please file an Issue and I'll try to add it asap.
