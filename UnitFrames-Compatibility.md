@@ -5,6 +5,7 @@ Currently, the following UnitFrames have been tested and are compatible with thi
 * agUnitFrames
 * Blizzard's UnitFrames
 * CT_RaidAssist
+* CT_UnitFrames
 * DiscordUnitFrames
 * Grid
 * LunaUnitFrames
