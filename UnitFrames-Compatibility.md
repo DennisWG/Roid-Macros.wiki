@@ -7,6 +7,7 @@ Currently, the following UnitFrames have been tested and are compatible with thi
 * CT_RaidAssist
 * CT_UnitFrames
 * DiscordUnitFrames
+* FocusFrame
 * Grid
 * NotGrid
 * LunaUnitFrames
