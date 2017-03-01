@@ -231,6 +231,37 @@ Will cast Flash Heal either on yourself when you have less than 40% health, or o
 Will cast Bloodthirst until your target has less than 20% health. At that point the macro will only cast Execute.
 
 
+### type:CreatureTypeId
+
+Checks whether the target of our action has the given CreatureTypeId.
+
+##### Available CreatureTypeIds:
+* Beast
+* Critter
+* Demon
+* Dragonkin
+* Elemental
+* Giant
+* Humanoid
+* Mechanical
+* Not specified
+* Totem
+* Undead
+
+You can also use your respective localized names. E.g. `Животное` instead of `Beast` in the ruRU client or `野獸` for zhTW clients.
+
+**Note:** I've taken the localized names from the legion version of wowwiki, so they may be incorrect. If you spot any mistakes, please forward the correctly localized names to me!
+
+Example:
+
+```lua
+/cast [@target type:Beast] Hibernate; Entangling Roots
+```
+
+Will cast Hibernate if your current target is a Beast. If not Entangling Roots will be cast instead.
+
+------------
+
 ### Combining Conditionals
 
 In the previous examples, I've made use of the feature of combining Conditionals. You're able to combine one Conditional of each category to create an 'and' equivalent conjunction, by adding additional Conditionals, separated by white spaces, into the brackets.
