@@ -15,14 +15,24 @@ Note, that you may use any spell you want within each Conditional. Also, there m
 
 ### mod:ctrl/shift/alt
 
-Modifier keys are a convenient way to save action bar space and make certain decisions.
+Modifier keys are a convenient way to save action bar space and make certain decisions. These can be combined by separating them using slashes `/` in between modifiers.
 
-Example:
+Examples:
 ```lua
 /cast [mod:ctrl] Healing Wave; Healing Wave (Rank 1)
 ```
 
 This will cast your highest rank of Healing Wave whenever you have the CTRL key pressed, otherwise Healing Wave rank 1.
+
+```lua
+/cast [mod:ctrl/shift] Healing Wave
+```
+
+You will cast Healing Wave when you have CTRL and SHIFT pressed.
+
+##### Remarks:
+
+Using my client I can not combine multiple modifiers on the same button. I have to use a second button with the desired key combination before the button gets pressed. This may be a client bug, but more research is needed.
 
 ### help / harm
 
