@@ -260,6 +260,30 @@ Example:
 
 Will cast Hibernate if your current target is a Beast. If not Entangling Roots will be cast instead.
 
+### [no]cooldown
+
+This Conditional will only fire when the given name of a spell or item is off/on cooldown.
+
+Example:
+
+```lua
+/cast [nocooldown:Spell_Lock] Spell Lock
+```
+
+Your Felhunter will cast `Spell Lock` when it is off cooldown.
+
+### [no]channeled
+
+This Conditional will only fire when you currently are [not] casting any channeled spells.
+
+Example:
+
+```lua
+/cast [nochanneled] Shadow Bolt
+```
+
+You will cast Shadow Bolt whenever you're not casting any channeled spells.
+
 ------------
 
 ### Combining Conditionals
