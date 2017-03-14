@@ -45,3 +45,14 @@ Macro 2: `Monkey`
 ```
 
 When you now use Macro 1 `Hawk`, the macro will call Macro 2 `Monkey` and check if it succeeded. Macro 2 will only succeed if the player doesn't have the `Aspect of the Monkey` buff active. If he does, the Macro will fail and the second part of Macro 1 `Hawk` will be executed!
+
+---------------------
+
+You're also able to use all Conditionals before invoking the Macro!
+
+
+```lua
+/cast [nostealth] {M1}
+```
+
+The Macro `M1` will be invoked when you're not in stealth.
