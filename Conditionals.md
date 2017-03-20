@@ -294,6 +294,19 @@ Example:
 
 You will cast Shadow Bolt whenever you're not casting any channeled spells.
 
+### [no]attacks:[UnitID](http://wow.gamepedia.com/index.php?title=UnitId&oldid=204442)
+
+This Conditional will only fire your target's target is [not] the given [UnitID](http://wow.gamepedia.com/index.php?title=UnitId&oldid=204442).
+
+Example:
+
+```lua
+/cast [attacks:player] {Yes}
+/cast [noattacks:player] {No}
+```
+
+This will execute the Macro with the name `Yes` if your target is currently attacking you and the Macro named `No` when it is not.
+
 ------------
 
 ### Combining Conditionals
