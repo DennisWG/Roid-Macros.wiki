@@ -296,7 +296,7 @@ You will cast Shadow Bolt whenever you're not casting any channeled spells.
 
 ### [no]attacks:[UnitID](http://wow.gamepedia.com/index.php?title=UnitId&oldid=204442)
 
-This Conditional will only fire your target's target is [not] the given [UnitID](http://wow.gamepedia.com/index.php?title=UnitId&oldid=204442).
+This Conditional will only fire when your target's target is [not] the given [UnitID](http://wow.gamepedia.com/index.php?title=UnitId&oldid=204442).
 
 Example:
 
@@ -306,6 +306,19 @@ Example:
 ```
 
 This will execute the Macro with the name `Yes` if your target is currently attacking you and the Macro named `No` when it is not.
+
+### isplayer:[UnitID](http://wow.gamepedia.com/index.php?title=UnitId&oldid=204442)/isnpc:[UnitID](http://wow.gamepedia.com/index.php?title=UnitId&oldid=204442)
+
+This Conditional will only fire when the given [UnitID](http://wow.gamepedia.com/index.php?title=UnitId&oldid=204442) is a player / npc.
+
+Example:
+
+```lua
+/cast [isplayer:target] {Yes}
+/cast [isnpc:target] {No}
+```
+
+This will execute the Macro with the name `Yes` if your target is a player and the Macro named `No` when it is not.
 
 ------------
 
