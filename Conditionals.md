@@ -179,7 +179,7 @@ This macro will cast Arcane Brilliance when you are in a party. It will cast Arc
 
 ### [no]buff:name, [no]debuff:name, [no]mybuff:name, [no]mydebuff:name
 
-Ensures that you (mybuff/mydebuff) or the specified target (buff/debuff) has the given buff or debuff. May be inverted by adding a 'no' at the beginning. The name of the buff may be abbreviated and must not contain anything that isn't a letter from the English alphabet. Spaces, however, must be replaced by an underscore '_'.
+Ensures that you (mybuff/mydebuff) or the specified target (buff/debuff) has the given buff or debuff. May be inverted by adding a 'no' at the beginning. The name of the buff may be abbreviated and must not contain anything that isn't a letter from the English alphabet. White spaces must be replaced by an underscore '_'.
 
 Examples:
 ```lua
