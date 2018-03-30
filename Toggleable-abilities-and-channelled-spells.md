@@ -7,9 +7,12 @@ Example:
 
 You may now spam that button and Mind Flay will only be re-cast when the last one has finished or gets interrupted.
 
-Additionally, this works also for auto attacks and Auto Shot:
+Additionally, this works also for auto attacks, shooting wands and Auto Shot:
 ```lua
 /cast !Attack
+```
+```lua
+/cast !Shoot
 ```
 ```lua
 /cast !Auto Shot
